@@ -1,0 +1,13 @@
+/.文档/
+**/.godot/
+**/.import/
+*.import
+*.save
+*.log
+*.pck
+*.exe
+*.tmp
+.env
+.env.*
+Thumbs.db
+.DS_Store
